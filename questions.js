@@ -1,0 +1,98 @@
+export const questions = [
+  {
+    id: 1,
+    text: "It's Friday night. What's your villain origin story?",
+    meme: "no judgment zone fr fr 🤞",
+    answers: [
+      { id: "a", text: "Main character solo walk with headphones 🎧" },
+      { id: "b", text: "Group chat going OFF, chaos incoming 🍕" },
+      { id: "c", text: "YouTube rabbit hole until 4AM 🕳️" },
+      { id: "d", text: "I said 'let's meet up' and meant it 💀" },
+    ],
+    type: "social",
+  },
+  {
+    id: 2,
+    text: "Someone wrongs you. What's your energy?",
+    meme: "bestie don't lie to me 👀",
+    answers: [
+      { id: "a", text: "Silent treatment. They'll figure it out 🧊" },
+      { id: "b", text: "Direct convo, clear the air 🗣️" },
+      { id: "c", text: "Rant to my one trusted person 🫂" },
+      { id: "d", text: "Already moved on, not my problem anymore ✌️" },
+    ],
+    type: "conflict",
+  },
+  {
+    id: 3,
+    text: "Your brain at 2 AM is basically:",
+    meme: "we all live here rent free 😮‍💨",
+    answers: [
+      { id: "a", text: "Replaying embarrassing moments from 2009 😭" },
+      { id: "b", text: "Planning world domination / new business 📈" },
+      { id: "c", text: "Deep philosophical questions no one asked for 🌀" },
+      { id: "d", text: "Already asleep. Sleep is sacred fr 💤" },
+    ],
+    type: "mind",
+  },
+  {
+    id: 4,
+    text: "What type of student/worker were/are you?",
+    meme: "it's giving... what exactly? 🤨",
+    answers: [
+      { id: "a", text: "Due at midnight, submitted at 11:59 🫡" },
+      { id: "b", text: "Color-coded everything, weeks ahead 📚" },
+      { id: "c", text: "Did it once, perfectly, never mentioned it 🫦" },
+      { id: "d", text: "Group project carrier. I did it all 😮‍💨" },
+    ],
+    type: "work",
+  },
+  {
+    id: 5,
+    text: "Pick your dream digital life:",
+    meme: "manifesting rn 🫶",
+    answers: [
+      { id: "a", text: "Viral creator with 10M followers 📱" },
+      { id: "b", text: "Anonymous genius everyone talks about 🕵️" },
+      { id: "c", text: "Niche community icon with 10K loyal fans 🎯" },
+      { id: "d", text: "Offline. Living in a cottagecore farmhouse 🌿" },
+    ],
+    type: "identity",
+  },
+  {
+    id: 6,
+    text: "How do people describe you behind your back?",
+    meme: "they're NOT lying 😭",
+    answers: [
+      { id: "a", text: "Lowkey chaotic but somehow pulls it off 🌪️" },
+      { id: "b", text: "Scarily calm and put-together 🧘" },
+      { id: "c", text: "Random as hell but in a good way 🎲" },
+      { id: "d", text: "That one person who actually listens 🫶" },
+    ],
+    type: "perception",
+  },
+  {
+    id: 7,
+    text: "A new app drops that everyone's using. You:",
+    meme: "be honest pls 🙏",
+    answers: [
+      { id: "a", text: "Already have it. Was there day zero ⚡" },
+      { id: "b", text: "Wait to see if it's actually fire 🧐" },
+      { id: "c", text: "Download it, get addicted, delete in a week 🗑️" },
+      { id: "d", text: "Don't care. My current apps > anything new 🧱" },
+    ],
+    type: "novelty",
+  },
+  {
+    id: 8,
+    text: "Your superpower in a group is:",
+    meme: "every squad needs one 💯",
+    answers: [
+      { id: "a", text: "Making everyone laugh even in awkward silence 😂" },
+      { id: "b", text: "Knowing exactly what to say and when 🎯" },
+      { id: "c", text: "Having the wildest idea that actually works 🧠" },
+      { id: "d", text: "Being the one everyone trusts with secrets 🔐" },
+    ],
+    type: "role",
+  },
+];
